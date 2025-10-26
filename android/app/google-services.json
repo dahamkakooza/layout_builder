@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "896526733661",
+    "project_id": "responsive-book-store",
+    "storage_bucket": "responsive-book-store.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:896526733661:android:54ff04646d9136996398b4",
+        "android_client_info": {
+          "package_name": "com.example.responsive_book_store"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCiXzLfJp6enltbdYGM1Gw2v-qdPIHpFzg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
